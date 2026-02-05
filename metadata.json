@@ -1,0 +1,8 @@
+{
+  "name": "AceHigh Blackjack Tournament Engine",
+  "description": "A professional-grade Blackjack tournament platform featuring multi-round elimination, deterministic SHA-256 RNG fairness, and Gemini-powered dealer commentary.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
